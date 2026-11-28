@@ -50,6 +50,7 @@
           hooks = {
             cspell.package = dk.nodeTool "cspell";
             eslint.enable = true;
+            markdownlint-cli2.settings.configPath = ".markdownlint-cli2.jsonc";
             nu-check.enable = true;
             prettier = {
               enable = true;

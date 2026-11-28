@@ -1,9 +1,13 @@
 {
   "config": {
+    "extends": "./.markdownlint-devkit.jsonc",
+
     // kiln preserves punctuation that GitHub's heading slugger drops.
     "link-fragments": false,
     "no-hard-tabs": { "code_blocks": false },
     "no-inline-html": false,
     "no-trailing-punctuation": false,
   },
+
+  "gitignore": true,
 }
