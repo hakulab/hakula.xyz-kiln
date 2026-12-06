@@ -15,7 +15,7 @@
     kiln.url = "github:hakulab/kiln/v1.1.0";
 
     devkit = {
-      url = "github:hakulab/devkit/v3";
+      url = "github:hakulab/devkit/v4";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
@@ -60,36 +60,43 @@
       in
       {
         # ------------------------------------------------------------------------------------------
-        # Dev Shell
+        # Dev Shells
         # ------------------------------------------------------------------------------------------
-        devShells.default =
-          let
-            titleFonts = pkgs.google-fonts.override {
-              fonts = [ "Shippori Mincho" ];
+        devShells = {
+          default =
+            let
+              titleFonts = pkgs.google-fonts.override {
+                fonts = [ "Shippori Mincho" ];
+              };
+            in
+            pkgs.mkShell {
+              name = "hakula.xyz-kiln-dev";
+
+              inputsFrom = [ preCommit ];
+
+              packages = [
+                kiln.packages.${system}.kiln
+                dk.nushell
+              ]
+              ++ builtins.attrValues dk.nodeToolchain
+              ++ (with pkgs; [
+                fontconfig
+                (python314.withPackages (ps: [ ps.pillow ]))
+              ]);
+
+              FONTCONFIG_FILE = pkgs.makeFontsConf {
+                fontDirectories = [
+                  "${pkgs.sarasa-gothic}/share/fonts"
+                  "${titleFonts}/share/fonts"
+                ];
+              };
             };
-          in
-          pkgs.mkShell {
-            name = "hakula.xyz-kiln-dev";
 
-            inputsFrom = [ preCommit ];
-
-            packages = [
-              kiln.packages.${system}.kiln
-              dk.nushell
-            ]
-            ++ builtins.attrValues dk.nodeToolchain
-            ++ (with pkgs; [
-              fontconfig
-              (python314.withPackages (ps: [ ps.pillow ]))
-            ]);
-
-            FONTCONFIG_FILE = pkgs.makeFontsConf {
-              fontDirectories = [
-                "${pkgs.sarasa-gothic}/share/fonts"
-                "${titleFonts}/share/fonts"
-              ];
-            };
+          workers = pkgs.mkShell {
+            name = "hakula.xyz-kiln-workers";
+            packages = builtins.attrValues dk.nodeToolchain;
           };
+        };
 
         # ------------------------------------------------------------------------------------------
         # Formatter

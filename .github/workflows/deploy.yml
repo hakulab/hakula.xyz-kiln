@@ -21,7 +21,7 @@ jobs:
       base-url: ${{ github.ref_name == 'dev' && 'https://dev.hakula.xyz' || '' }}
 
   deploy:
-    needs: build
+    needs: [build]
     runs-on: ubuntu-latest
     timeout-minutes: 30
     environment:
@@ -32,13 +32,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
         with:
+          ref: ${{ github.sha }}
           persist-credentials: false
 
       - name: Set up Nix
-        uses: hakulab/devkit/.github/actions/setup-nix@v3
-
-      - name: Install dependencies
-        run: nix develop -c pnpm install --frozen-lockfile
+        uses: hakulab/devkit/.github/actions/setup-nix@v4
 
       - name: Download site artifact
         uses: actions/download-artifact@v8
@@ -48,8 +46,10 @@ jobs:
 
       - name: Deploy to Cloudflare Workers
         id: workers
-        uses: hakulab/devkit/.github/actions/workers@v3
+        uses: hakulab/devkit/.github/actions/workers@v4
         with:
+          dev-shell: workers
+          install: 'true'
           wrangler-environment: ${{ github.ref_name == 'dev' && 'dev' || '' }}
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
