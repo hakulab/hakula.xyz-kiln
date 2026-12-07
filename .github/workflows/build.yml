@@ -28,9 +28,10 @@ jobs:
           fetch-depth: 0
           submodules: true
           lfs: true
+          persist-credentials: false
 
       - name: Set up Nix
-        uses: hakulab/devkit/.github/actions/setup-nix@v3
+        uses: hakulab/devkit/.github/actions/setup-nix@v4
 
       - name: Build site
         env:
