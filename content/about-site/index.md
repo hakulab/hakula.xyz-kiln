@@ -26,12 +26,13 @@ url = "https://www.pixiv.net/artworks/70180757"
 | 云存储 | [Cloudreve] & [Backblaze B2] |
 | 图床   | [Cloudflare R2]              |
 | 流媒体 | [PeerTube]                   |
-| 监控   | [Netdata] & [Better Stack]   |
+| 监控   | [Beszel] & [Better Stack]    |
 
 ## 更新日志
 
 | 日期           | 更新内容                                                                                                                               |
 | :------------- | :------------------------------------------------------------------------------------------------------------------------------------- |
+| 2026-12-09     | 服务器监控迁移至 [Beszel]，弃用 [Netdata]。                                                                                            |
 | 2026-11-07     | 图床迁移至 [Cloudflare R2]，弃用 [PicList] 及 [腾讯云 COS][COS]。                                                                      |
 | **2026-09-06** | 新站迁移计划完成，总耗时约 160 小时。                                                                                                  |
 | 2026-05-08     | 新站接入 [Twikoo API Worker] 评论后端。                                                                                                |
@@ -78,6 +79,7 @@ url = "https://www.pixiv.net/artworks/70180757"
 
 [Algolia]: https://www.algolia.com
 [Backblaze B2]: https://www.backblaze.com/cloud-storage
+[Beszel]: https://beszel.dev
 [Better Stack]: https://betterstack.com
 [CloudCone]: /links/cloudcone-cn
 [Cloudflare]: https://www.cloudflare.com
