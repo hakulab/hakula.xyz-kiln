@@ -8,7 +8,7 @@ Deploys queue per branch. A run fails if its commit is no longer the branch head
 
 ## Pull request previews
 
-Same-repository PRs except those opened by Dependabot get a `pr-<number>` Worker Preview with stable and per-push URLs in a PR comment. Closing the PR deletes its preview. Deploy and cleanup share a queue per PR and check that the event is still current. Cleanup runs the trusted `pull_request_target` base checkout with deploy secrets and read-only GitHub permissions.
+Same-repository PRs except those opened by Dependabot get a `pr-<number>` Worker Preview with stable and per-push URLs in a PR comment. Closing the PR deletes its preview. Deploy and cleanup share a queue per PR and check that the event is still current. Cleanup runs on `pull_request: closed` with deploy secrets and read-only GitHub permissions.
 
 Previews serve a bare `Not found` for missing paths, because Worker Previews ignore `not_found_handling` ([workers-sdk#16047](https://github.com/cloudflare/workers-sdk/issues/16047)).
 

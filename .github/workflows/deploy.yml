@@ -36,7 +36,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Nix
-        uses: hakulab/devkit/.github/actions/setup-nix@v4
+        uses: hakulab/devkit/.github/actions/setup-nix@v5
 
       - name: Download site artifact
         uses: actions/download-artifact@v8
@@ -46,7 +46,7 @@ jobs:
 
       - name: Deploy to Cloudflare Workers
         id: workers
-        uses: hakulab/devkit/.github/actions/workers@v4
+        uses: hakulab/devkit/.github/actions/workers@v5
         with:
           dev-shell: workers
           install: 'true'
