@@ -21,7 +21,7 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
-    uses: hakulab/devkit/.github/workflows/workers-preview.yml@v4
+    uses: hakulab/devkit/.github/workflows/workers-preview.yml@v5
     with:
       dev-shell: workers
       artifact-name: site-public
