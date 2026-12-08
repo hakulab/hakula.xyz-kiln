@@ -13,6 +13,7 @@ Bangumi
 Beatmania
 beatoraja
 BEMANI
+Beszel
 Bilibili
 bioinformatics
 bmsid
