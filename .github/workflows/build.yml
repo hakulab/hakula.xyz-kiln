@@ -31,7 +31,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Nix
-        uses: hakulab/devkit/.github/actions/setup-nix@v5
+        uses: hakulab/devkit/.github/actions/setup-nix@v6
 
       - name: Build site
         env:
