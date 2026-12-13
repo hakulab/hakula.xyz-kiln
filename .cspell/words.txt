@@ -24,7 +24,6 @@ Brod
 btest
 BTFNT
 Bölük
-Cachix
 Cazotte
 Cepstral
 Chihaya

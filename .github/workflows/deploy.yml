@@ -11,6 +11,7 @@ concurrency:
 
 permissions:
   contents: read
+  id-token: write
 
 jobs:
   build:
@@ -36,7 +37,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Nix
-        uses: hakulab/devkit/.github/actions/setup-nix@v6
+        uses: hakulab/devkit/.github/actions/setup-nix@v7
 
       - name: Download site artifact
         uses: actions/download-artifact@v8
@@ -46,7 +47,7 @@ jobs:
 
       - name: Deploy to Cloudflare Workers
         id: workers
-        uses: hakulab/devkit/.github/actions/workers@v6
+        uses: hakulab/devkit/.github/actions/workers@v7
         with:
           dev-shell: workers
           install: 'true'
