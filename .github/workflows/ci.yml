@@ -15,14 +15,18 @@ concurrency:
 
 jobs:
   nix:
+    permissions:
+      contents: read
+      id-token: write
     uses: hakulab/devkit/.github/workflows/nix.yml@v7
     with:
       submodules: true
-    secrets:
-      CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
 
   site:
     name: Site Check
+    permissions:
+      contents: read
+      id-token: write
     uses: ./.github/workflows/build.yml
 
   result:
