@@ -72,7 +72,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 | 键盘 | NiZ Plum X108 EC-Bluetooth 35G Black |
 | 鼠标 | Razer Basilisk V3                    |
 
-## :video_game: 游戏
+## :video_game: 娱乐
 
 ![不为所动，做更专业的自己](assets/you-need-more-practice.webp)
 
@@ -94,12 +94,6 @@ url = "https://www.pixiv.net/artworks/64035231"
 [llsif]: https://lovelive-sif.bushimo.jp
 [beatstage]: https://www.beatstage.com
 [beatstage-me]: https://www.beatstage.com/profile/16666
-
-### Galgame
-
-- [AVG 个人评测数据](/posts/avg/impressions/)
-- [AVG 评测 - 哔哩哔哩专栏](https://www.bilibili.com/read/readlist/rl228822)
-- [Bangumi 番组计划](https://bgm.tv/user/hakula_1234567)
 
 ### 立直麻将
 
@@ -126,7 +120,19 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 [arknights]: https://ak.hypergryph.com
 
-## :headphones: 音乐
+### ACGN
+
+- [动画个人评测数据](/posts/anime/impressions/)
+- [AVG 个人评测数据](/posts/avg/impressions/)
+- [AVG 评测 - 哔哩哔哩专栏](https://www.bilibili.com/read/readlist/rl228822)
+- [Bangumi 番组计划](https://bgm.tv/user/hakula_1234567)
+
+### 阅读
+
+- [NeoDB](https://neodb.social/users/hakula139@mastodon.social)
+- [豆瓣](https://www.douban.com/people/hakula139)
+
+### 音乐
 
 <!-- cspell:disable-next-line -->
 
