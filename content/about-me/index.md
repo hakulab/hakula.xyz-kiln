@@ -42,7 +42,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 | CET-6    | 678（裸考）= 听力满分 249 + 阅读 243 + 写作翻译 186 | 2019-06 |
 | #34 CPhO | 上海赛区 省一 #15（省队 12 人）                     | 2017-09 |
 
-## :rocket: 开源项目 & 技术栈
+## :rocket: 开源项目
 
 - **[GitHub Profile]**：概览
 - **[Hakula Lab]**：近期活跃项目
