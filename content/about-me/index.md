@@ -64,7 +64,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 - **[agents.nix]**：基于 Home Manager 与 `nix-darwin` 的声明式多 Harness AI Agent 编排层。
 
-  - 在 Claude Code、Codex、`oxide-code`、OMP 与 Antigravity 之间复用同一份声明式配置，统一解决 Profile / 渠道切换、按能力路由模型与 [分角色多 Agent 编排][agent-company]。
+  - 在 Claude Code、Codex、Antigravity、OMP 与 Oxide Code 之间复用同一份声明式配置，统一解决 Profile / 渠道切换、按能力路由模型与 [分角色多 Agent 编排][agent-company]。
   - 求值期校验权限策略、Nushell Hook、运行时密钥路径与 [跨客户端技能分发][hakulab-plugins]。
 
 - **[devkit]** & **[flake-catalog]**：面向 20+ 仓库的 DRY 团队级工程 Preset 与包目录。
