@@ -15,12 +15,12 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 ## :briefcase: 工作经历
 
-| 公司 / 部门                       | 岗位             | Base |              时间 |
-| :-------------------------------- | :--------------- | :--- | ----------------: |
-| [佳期投资] / Tech                 | Core Engineer    | 上海 |    2024-05 ~ 至今 |
-| 腾讯 / IEG / 天美 T1 / [元梦之星] | 后台开发         | 上海 | 2023-07 ~ 2024-05 |
-| 腾讯 / IEG / 天美 T1 / [刺客信条] | 后台开发         | 上海 | 2021-07 ~ 2023-07 |
-| 字节跳动 / 飞书 / RTC             | 后台开发（实习） | 上海 | 2021-03 ~ 2021-06 |
+| 公司 / 部门                       | 岗位             | 方向                        |              时间 |
+| :-------------------------------- | :--------------- | :-------------------------- | ----------------: |
+| [佳期投资] / Tech                 | Core Engineer    | 数据基建、全栈开发、AI 提效 |    2024-05 ~ 至今 |
+| 腾讯 / IEG / 天美 T1 / [元梦之星] | 游戏服务端开发   | Java 后端                   | 2023-07 ~ 2024-05 |
+| 腾讯 / IEG / 天美 T1 / [刺客信条] | 游戏服务端开发   | C++ 后端、Go 可观测性       | 2021-07 ~ 2023-07 |
+| 字节跳动 / 飞书 / RTC             | 后台开发（实习） | Vue 3 / TypeScript 全栈开发 | 2021-03 ~ 2021-06 |
 
 [佳期投资]: https://www.jqinvestments.com
 [元梦之星]: https://ymzx.qq.com
@@ -35,73 +35,22 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 [拔尖计划]: https://cs.fudan.edu.cn/15/97/c24752a267671/page.htm
 
-## :star2: 历史成绩
+## :trophy: 历史成绩
 
-| 竞赛 / 测试 | 名次 / 成绩           |    时间 |
-| :---------- | :-------------------- | ------: |
-| CET-6       | 678 = 249 + 243 + 186 | 2019-06 |
-| #34 CPhO    | 上海赛区 省一 #16     | 2017-09 |
+| 项目     | 成绩                                                |    时间 |
+| :------- | :-------------------------------------------------- | ------: |
+| CET-6    | 678（裸考）= 听力满分 249 + 阅读 243 + 写作翻译 186 | 2019-06 |
+| #34 CPhO | 上海赛区 省一 #15（省队 12 人）                     | 2017-09 |
 
-## :hammer_and_wrench: 技术
+## :rocket: 开源项目
 
-[![wakatime](https://wakatime.com/badge/user/f4a35a1f-0e29-4093-a647-e66aad164737.svg){height=20}](https://wakatime.com/@f4a35a1f-0e29-4093-a647-e66aad164737)
+- **[GitHub Profile]**：概览
+- **[Hakula Lab]**：近期活跃项目
+- **[Hakula Attic]**：早期归档项目
 
-<!-- Icons downloaded from https://github.com/devicons/devicon -->
-
-### 编程语言
-
-::: {.tech-icons}
-
-[![C++](assets/icons/cplusplus.svg){.tech-icon width=50 height=50}](https://www.cplusplus.com)
-[![Rust](assets/icons/rust.svg){.tech-icon .monochrome-icon width=50 height=50}](https://www.rust-lang.org)
-[![Python](assets/icons/python.svg){.tech-icon width=50 height=50}](https://www.python.org)
-[![TypeScript](assets/icons/typescript.svg){.tech-icon width=50 height=50}](https://www.typescriptlang.org)
-[![Go](assets/icons/go.svg){.tech-icon width=50 height=50}](https://golang.org)
-[![Nix](assets/icons/nixos.svg){.tech-icon width=50 height=50}](https://nixos.org)
-[![Bash](assets/icons/bash.svg){.tech-icon .monochrome-icon width=50 height=50}](https://www.gnu.org/software/bash/)
-
-:::
-
-### 技术栈
-
-::: {.tech-icons}
-
-[![Vue](assets/icons/vuejs.svg){.tech-icon width=50 height=50}](https://vuejs.org)
-[![Tailwind CSS](assets/icons/tailwindcss.svg){.tech-icon width=50 height=50}](https://tailwindcss.com)
-[![Node.js](assets/icons/nodejs.svg){.tech-icon width=50 height=50}](https://nodejs.org)
-[![MySQL](assets/icons/mysql.svg){.tech-icon width=50 height=50}](https://www.mysql.com)
-[![DuckDB](assets/icons/duckdb.svg){.tech-icon width=50 height=50}](https://duckdb.org)
-[![MongoDB](assets/icons/mongodb.svg){.tech-icon width=50 height=50}](https://www.mongodb.com)
-[![Redis](assets/icons/redis.svg){.tech-icon width=50 height=50}](https://redis.io)
-[![Elasticsearch](assets/icons/elasticsearch.svg){.tech-icon width=50 height=50}](https://www.elastic.co)
-[![CMake](assets/icons/cmake.svg){.tech-icon width=50 height=50}](https://cmake.org)
-[![Docker](assets/icons/docker.svg){.tech-icon width=50 height=50}](https://www.docker.com)
-[![Podman](assets/icons/podman.svg){.tech-icon width=50 height=50}](https://podman.io)
-[![Kubernetes](assets/icons/kubernetes.svg){.tech-icon width=50 height=50}](https://kubernetes.io)
-[![Nginx](assets/icons/nginx.svg){.tech-icon width=50 height=50}](https://nginx.org)
-[![Cloudflare](assets/icons/cloudflare.svg){.tech-icon width=50 height=50}](https://www.cloudflare.com)
-[![GitHub](assets/icons/github.svg){.tech-icon .monochrome-icon width=50 height=50}](https://github.com)
-[![GitLab](assets/icons/gitlab.svg){.tech-icon width=50 height=50}](https://gitlab.com)
-[![Prometheus](assets/icons/prometheus.svg){.tech-icon width=50 height=50}](https://prometheus.io)
-[![Grafana](assets/icons/grafana.svg){.tech-icon width=50 height=50}](https://grafana.com)
-
-:::
-
-### 开发环境
-
-::: {.tech-icons}
-
-[![Claude Code](assets/icons/claudecode.svg){.tech-icon width=50 height=50}](https://claude.com/product/claude-code)
-[![Codex](assets/icons/codex.svg){.tech-icon width=50 height=50}](https://openai.com/codex)
-[![Gemini](assets/icons/gemini.svg){.tech-icon width=50 height=50}](https://gemini.google.com)
-[![Zed](assets/icons/zed.svg){.tech-icon width=50 height=50}](https://zed.dev)
-[![Cursor](assets/icons/cursor.svg){.tech-icon width=50 height=50}](https://cursor.com)
-[![Nix / NixOS](assets/icons/nixos.svg){.tech-icon width=50 height=50}](https://nixos.org)
-[![macOS](assets/icons/apple.svg){.tech-icon .monochrome-icon width=50 height=50}](https://www.apple.com/macos)
-[![Zsh](assets/icons/zsh.svg){.tech-icon width=50 height=50}](https://zsh.sourceforge.io)
-[![Starship](assets/icons/starship.svg){.tech-icon width=50 height=50}](https://starship.rs)
-
-:::
+[GitHub Profile]: https://github.com/hakula139
+[Hakula Lab]: https://github.com/hakulab
+[Hakula Attic]: https://github.com/hakulattic
 
 ## :desktop_computer: 设备
 
@@ -123,11 +72,11 @@ url = "https://www.pixiv.net/artworks/64035231"
 | 键盘 | NiZ Plum X108 EC-Bluetooth 35G Black |
 | 鼠标 | Razer Basilisk V3                    |
 
-## :video_game: 游戏
-
-![不为所动，做更专业的自己](assets/you-need-more-practice.webp)
+## :sparkles: 娱乐
 
 ### 音游
+
+![不为所动，做更专业的自己](assets/you-need-more-practice.webp)
 
 | 游戏名                 | ID                             | 段位 / 实力                                               |              时间 |
 | :--------------------- | :----------------------------- | :-------------------------------------------------------- | ----------------: |
@@ -145,12 +94,6 @@ url = "https://www.pixiv.net/artworks/64035231"
 [llsif]: https://lovelive-sif.bushimo.jp
 [beatstage]: https://www.beatstage.com
 [beatstage-me]: https://www.beatstage.com/profile/16666
-
-### Galgame
-
-- [AVG 个人评测数据](/posts/avg/impressions/)
-- [AVG 评测 - 哔哩哔哩专栏](https://www.bilibili.com/read/readlist/rl228822)
-- [Bangumi 番组计划](https://bgm.tv/user/hakula_1234567)
 
 ### 立直麻将
 
@@ -177,7 +120,19 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 [arknights]: https://ak.hypergryph.com
 
-## :headphones: 音乐
+### ACGN
+
+- [动画个人评测数据](/posts/anime/impressions/)
+- [AVG 个人评测数据](/posts/avg/impressions/)
+- [AVG 评测 - 哔哩哔哩专栏](https://www.bilibili.com/read/readlist/rl228822)
+- [Bangumi 番组计划](https://bgm.tv/user/hakula_1234567)
+
+### 阅读
+
+- [NeoDB](https://neodb.social/users/hakula139@mastodon.social)
+- [豆瓣](https://www.douban.com/people/hakula139)
+
+### 音乐
 
 <!-- cspell:disable-next-line -->
 
