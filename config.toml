@@ -107,76 +107,82 @@ icon = "svg:qq"
 weight = 1
 
 [[menu.social]]
+name = "menu_social_wechat"
+url = "/assets/images/social/wechat.webp"
+icon = "fab fa-weixin"
+weight = 2
+
+[[menu.social]]
 name = "Telegram"
 url = "https://t.me/hakulaTG"
 icon = "svg:telegram"
-weight = 2
+weight = 3
 external = true
 
 [[menu.social]]
 name = "menu_social_email"
 url = "mailto:i@hakula.xyz"
 icon = "fas fa-envelope"
-weight = 3
+weight = 4
 
 [[menu.social]]
 name = "GitHub"
 url = "https://github.com/hakula139"
 icon = "svg:github"
-weight = 4
+weight = 5
 external = true
 
 [[menu.social]]
 name = "LinkedIn"
 url = "https://linkedin.com/in/hakula"
 icon = "svg:linkedin"
-weight = 5
+weight = 6
 external = true
 
 [[menu.social]]
 name = "Bilibili"
 url = "https://space.bilibili.com/3507112"
 icon = "svg:bilibili"
-weight = 6
+weight = 7
 external = true
 
 [[menu.social]]
 name = "Bangumi"
 url = "https://bgm.tv/user/hakula_1234567"
 icon = "svg:bangumi"
-weight = 7
+weight = 8
 external = true
 
 [[menu.social]]
 name = "menu_social_douban"
 url = "https://www.douban.com/people/hakula139"
 icon = "svg:douban"
-weight = 8
+weight = 9
 external = true
 
 [[menu.social]]
 name = "NeoDB"
 url = "https://neodb.social/users/hakula139@mastodon.social"
 icon = "svg:neodb"
-weight = 9
+weight = 10
 external = true
 
 [[menu.social]]
 name = "Steam"
 url = "https://steamcommunity.com/id/hakula139"
 icon = "svg:steam"
-weight = 10
+weight = 11
 external = true
 
 [[menu.social]]
 name = "ListenBrainz"
 url = "https://listenbrainz.org/user/Hakula"
 icon = "svg:listenbrainz"
-weight = 11
+weight = 12
 external = true
 
 [[menu.social]]
 name = "RSS"
 url = "/index.xml"
 icon = "fas fa-rss"
-weight = 12
+weight = 13

@@ -10,5 +10,6 @@ menu_status = "可用性监控"
 menu_github = "网站源码"
 
 # 社交链接
+menu_social_wechat = "微信"
 menu_social_email = "邮箱"
 menu_social_douban = "豆瓣"

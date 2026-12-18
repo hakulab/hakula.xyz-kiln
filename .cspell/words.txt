@@ -232,6 +232,8 @@ Wakaba
 WakaTime
 WASAPI
 webp
+WeChat
+weixin
 Winnicott
 WMIX
 woogle
