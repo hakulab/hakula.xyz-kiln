@@ -60,7 +60,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 - **[nixos-config]**：统一管理 NixOS 服务器、macOS / WSL 工作站与离线 Docker 开发容器的单 Flake 基础设施。
 
   - 基于 [Colmena 与 disko 部署][nixos-arch]，内置 CI 与部署 derivation 一致性校验、Tailscale 远程构建节点与自建 OIDC 二进制缓存。
-  - 加固的 systemd 自托管服务，以及带密钥接收方自动审计的 `sops-nix` 密钥管理。
+  - 承载 [10 余项加固自托管服务][about-site]，配合 `sops-nix` 加密密钥与接收方自动审计。
 
 - **[agents.nix]**：面向多款 Coding Agent 的声明式 Home Manager 与 `nix-darwin` 模块。
 
@@ -196,6 +196,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 [oxide-acp]: https://ox.hakula.xyz/reference/extensions/acp/
 [nixos-config]: https://github.com/hakulab/nixos-config
 [nixos-arch]: https://github.com/hakulab/nixos-config/blob/main/docs/reference/architecture.md
+[about-site]: /about-site/
 [agents.nix]: https://github.com/hakulab/agents.nix
 [hakulab-plugins]: https://github.com/hakulab/plugins
 [devkit]: https://github.com/hakulab/devkit
