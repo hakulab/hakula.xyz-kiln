@@ -20,7 +20,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 | [佳期投资] / Tech                 | Core Engineer    | 数据基建、全栈开发、AI 提效 |    2024-05 ~ 至今 |
 | 腾讯 / IEG / 天美 T1 / [元梦之星] | 游戏服务端开发   | Java 后端                   | 2023-07 ~ 2024-05 |
 | 腾讯 / IEG / 天美 T1 / [刺客信条] | 游戏服务端开发   | C++ 后端、Go 可观测性       | 2021-07 ~ 2023-07 |
-| 字节跳动 / 飞书 / RTC             | 后台开发（实习） | Vue 3 / TypeScript 全栈     | 2021-03 ~ 2021-06 |
+| 字节跳动 / 飞书 / RTC             | 后台开发（实习） | Vue 3 / TypeScript 全栈开发 | 2021-03 ~ 2021-06 |
 
 [佳期投资]: https://www.jqinvestments.com
 [元梦之星]: https://ymzx.qq.com
