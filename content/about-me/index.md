@@ -71,7 +71,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 
   - 统一复用 GitHub Actions 工作流（CI、OIDC 二进制缓存、发布与 Renovate）以及共享 Nix devShell、类型化 Nushell 工具链、pre-commit / linter 配置预设与锁定包目录。
 
-### Web 工程
+### 全栈与 Web 工程
 
 - **[HAKULA†CHANNEL]**：基于自研静态与边缘技术栈构建的个人站。
 
