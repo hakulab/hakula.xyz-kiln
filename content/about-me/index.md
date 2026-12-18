@@ -84,7 +84,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 [![wakatime](https://wakatime.com/badge/user/f4a35a1f-0e29-4093-a647-e66aad164737.svg){height=20}](https://wakatime.com/@f4a35a1f-0e29-4093-a647-e66aad164737)
 
 - **编程语言**：C++, Python, TypeScript, Rust, Nix, Nushell
-- **AI 工程**：CLI-first Agent Harness、上下文与 Prompt Cache 工程、确定性权限边界、声明式多 Agent 工作流
+- **AI 工程**：CLI-first Harness 工程、插件架构、声明式多 Agent 编排、记忆系统
 - **数据与存储**：Apache Arrow, Parquet, DuckDB, PostgreSQL
 - **基础设施与 DevOps**：Nix / NixOS, Kubernetes, GitOps, Docker, Cloudflare Workers, Prometheus, Grafana
 - **Web**：Vue, Tailwind CSS
