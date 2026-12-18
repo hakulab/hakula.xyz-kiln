@@ -35,7 +35,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 [拔尖计划]: https://cs.fudan.edu.cn/15/97/c24752a267671/page.htm
 
-## :star2: 历史成绩
+## :trophy: 历史成绩
 
 | 项目     | 成绩                                                |    时间 |
 | :------- | :-------------------------------------------------- | ------: |
@@ -72,7 +72,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 | 键盘 | NiZ Plum X108 EC-Bluetooth 35G Black |
 | 鼠标 | Razer Basilisk V3                    |
 
-## :video_game: 娱乐
+## :sparkles: 娱乐
 
 ![不为所动，做更专业的自己](assets/you-need-more-practice.webp)
 
