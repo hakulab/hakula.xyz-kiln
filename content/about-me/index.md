@@ -85,7 +85,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 - **编程语言**：C++, Rust, Python, TypeScript, Nix, Nushell。
 - **AI 工程**：CLI-first Agent Harness、上下文与 Prompt Cache 工程、确定性权限边界、声明式多 Agent 工作流。
 - **数据与存储**：Apache Arrow, Parquet, DuckDB, PostgreSQL。
-- **基础设施与 DevOps**：Nix / NixOS, Kubernetes, Docker, Cloudflare Workers, Prometheus, Grafana。
+- **基础设施与 DevOps**：Nix / NixOS, Kubernetes, GitOps, Docker, Cloudflare Workers, Prometheus, Grafana。
 - **Web**：Vue, Tailwind CSS。
 
 ## :desktop_computer: 设备
