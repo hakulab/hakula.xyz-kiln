@@ -15,12 +15,12 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 ## :briefcase: 工作经历
 
-| 公司 / 部门                       | 岗位               | 方向                                           |              时间 |
-| :-------------------------------- | :----------------- | :--------------------------------------------- | ----------------: |
-| [佳期投资] / Tech                 | Core Engineer      | 量化数据基建、全栈数据与认证平台、AI 工程提效  |    2024-05 ~ 至今 |
-| 腾讯 / IEG / 天美 T1 / [元梦之星] | 游戏服务端开发     | Java 后端、压测                                | 2023-07 ~ 2024-05 |
-| 腾讯 / IEG / 天美 T1 / [刺客信条] | C++ 游戏服务端开发 | C++ 业务、Go 基础设施与监控、Python 自动化测试 | 2021-07 ~ 2023-07 |
-| 字节跳动 / 飞书 / RTC             | 后台开发（实习）   | Vue 3 / TypeScript 全栈                        | 2021-03 ~ 2021-06 |
+| 公司 / 部门                       | 岗位             | 方向                                           |              时间 |
+| :-------------------------------- | :--------------- | :--------------------------------------------- | ----------------: |
+| [佳期投资] / Tech                 | Core Engineer    | 数据基建、全栈开发、AI 提效                    |    2024-05 ~ 至今 |
+| 腾讯 / IEG / 天美 T1 / [元梦之星] | 游戏服务端开发   | Java 后端                                      | 2023-07 ~ 2024-05 |
+| 腾讯 / IEG / 天美 T1 / [刺客信条] | 游戏服务端开发   | C++ 业务、Go 基础设施与监控、Python 自动化测试 | 2021-07 ~ 2023-07 |
+| 字节跳动 / 飞书 / RTC             | 后台开发（实习） | Vue 3 / TypeScript 全栈                        | 2021-03 ~ 2021-06 |
 
 [佳期投资]: https://www.jqinvestments.com
 [元梦之星]: https://ymzx.qq.com
@@ -51,29 +51,29 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 - **[oxide-code]**：极简内核、一切皆插件的 Rust Coding Agent Harness。
 
-  - 面向快速演进的 AI 模型与工作流，摆脱单体 Harness 的历史包袱：核心工具、上下文压缩、安全护栏与记忆系统均运行在语言无关的 [进程外 JSON-RPC 2.0 边界][oxide-protocol] 之外，各层皆可随最佳实践独立替换。
+  - 面对快速演进的模型与工作流，避免单体 Harness 带来的演进包袱：核心工具、上下文压缩、安全护栏与记忆系统均作为独立进程插件，通过语言无关的 [JSON-RPC 2.0 协议][oxide-protocol] 与内核通信，随时可按需替换。
   - 将 Claude Code、Codex 等各类 Harness 中十余种碎片化概念（从 `AGENTS.md`、Skills、Workflows 到 Modes、Hooks、Subagents 与 Agent Teams）收束为 [6 个正交原语][oxide-principles]。
-  - [约 14 MiB 原生二进制][oxide-performance]，< 10 ms 启动，零遥测、无后台守护进程，原生支持 [ACP][oxide-acp] 与 Nix Flake（只读 XDG 配置）以及无损 SQLite 会话树。
+  - [约 14 MiB 原生二进制][oxide-performance]，启动耗时 < 10 ms，零遥测、无常驻进程；内置无损 SQLite 会话树，原生支持 [ACP][oxide-acp] 与 Nix Flake（只读 XDG 配置）。
 
 ### 声明式 Nix 与 DevOps
 
-- **[nixos-config]**：统一管理 NixOS 服务器、macOS / WSL 工作站与离线 Docker 开发容器的单 Flake 基础设施。
+- **[nixos-config]**：用单个 Nix Flake 统一管理 NixOS 服务器、macOS / WSL 工作站与离线 Docker 开发容器。
 
-  - 基于 [Colmena 与 disko 部署][nixos-arch]，内置 CI 与部署 derivation 一致性校验、Tailscale 远程构建节点与自建 OIDC 二进制缓存。
-  - 承载 [10 余项加固自托管服务][nixos-services]，配合 `sops-nix` 加密密钥与接收方自动审计。
+  - 基于 [Colmena 与 disko 部署][nixos-arch]，校验 CI 与实际部署的 derivation 一致性，并配套 Tailscale 远程构建与自建 OIDC 二进制缓存。
+  - 运行 [10 余项加固自托管服务][nixos-services]，通过 `sops-nix` 管理加密密钥并自动审计接收方。
 
-- **[agents.nix]**：基于 Home Manager 与 `nix-darwin` 的声明式多 Harness AI Agent 编排层。
+- **[agents.nix]**：基于 Home Manager 与 `nix-darwin` 的多 Harness 声明式配置与编排层。
 
-  - 在 Claude Code、Codex、Antigravity、OMP 与 Oxide Code 之间复用同一份声明式配置，统一解决 Profile / 渠道切换、按能力路由模型与 [分角色多 Agent 编排][agent-company]。
-  - 求值期校验权限策略、Nushell Hook、运行时密钥路径与 [跨客户端技能分发][hakulab-plugins]。
+  - 在 Claude Code、Codex、Antigravity、OMP 与 Oxide Code 之间复用同一份声明式配置，统一管理 Profile / 渠道切换、按能力路由模型与 [分角色多 Agent 编排][agent-company]。
+  - 在 Nix 求值期校验权限策略，并统一配置 Nushell Hook、运行时密钥路径与 [跨客户端技能分发][hakulab-plugins]。
 
-- **[devkit]** & **[flake-catalog]**：面向 20+ 仓库的 DRY 团队级工程 Preset 与包目录。
+- **[devkit]** & **[flake-catalog]**：面向 20+ 仓库的统一工程预设与锁定包目录。
 
-  - 统一复用 GitHub Actions 工作流（CI、OIDC 二进制缓存、发布与 Renovate）以及共享 Nix devShell、类型化 Nushell 工具链、pre-commit / linter 配置预设与锁定包目录。
+  - 复用 GitHub Actions 工作流（CI、OIDC 二进制缓存、发版与 Renovate），并共享 Nix devShell、类型化 Nushell 工具链与 pre-commit / linter 规范。
 
 ### 全栈与 Web 工程
 
-- **[HAKULA†CHANNEL]**：基于自研静态与边缘技术栈构建的个人站。
+- **[HAKULA†CHANNEL]**：基于自研静态与边缘技术栈搭建的个人站。
 
   - **[kiln]**：面向中文技术写作的 Rust 静态站点生成器，支持 [Pandoc 属性与可嵌套、数据驱动的 `:::` 指令][kiln-syntax]、页面级 CSS / Tailwind 打包、内容哈希指纹与 WebP LQIP 占位图。
   - **[IgnIt]**：基于 Tailwind CSS v4 的毛玻璃主题，提供语义化设计 Token、按需资源加载与中文排版优化。
