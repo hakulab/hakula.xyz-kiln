@@ -62,13 +62,14 @@ url = "https://www.pixiv.net/artworks/64035231"
   - 基于 [Colmena 与 disko 部署][nixos-arch]，内置 CI 与部署 derivation 一致性校验、Tailscale 远程构建节点与自建 OIDC 二进制缓存。
   - 承载 [10 余项加固自托管服务][nixos-services]，配合 `sops-nix` 加密密钥与接收方自动审计。
 
-- **[agents.nix]**：面向多款 Coding Agent 的声明式 Home Manager 与 `nix-darwin` 模块。
+- **[agents.nix]**：基于 Home Manager 与 `nix-darwin` 的声明式多 Harness AI Agent 编排层。
 
-  - 在求值阶段完成权限策略校验，统一管理按能力路由的模型配置、Nushell Hook、运行时密钥路径与 [跨客户端技能分发][hakulab-plugins]。
+  - 在 Claude Code、Codex、`oxide-code`、OMP 与 Antigravity 之间复用同一份声明式配置，统一解决 Profile / 渠道切换、按能力路由模型与 [分角色多 Agent 编排][agent-company]。
+  - 求值期校验权限策略、Nushell Hook、运行时密钥路径与 [跨客户端技能分发][hakulab-plugins]。
 
-- **[devkit]** & **[flake-catalog]**：跨仓库工程治理与包供应链。
+- **[devkit]** & **[flake-catalog]**：面向 20+ 仓库的 DRY 团队级工程 Preset 与包目录。
 
-  - 提供版本锁定的 Nix devShell、类型化 Nushell 工具链、统一 pre-commit 门禁、可复用 OIDC 发布工作流与锁定包目录。
+  - 统一复用 GitHub Actions 工作流（CI、OIDC 二进制缓存、发布与 Renovate）以及共享 Nix devShell、类型化 Nushell 工具链、pre-commit / linter 配置预设与锁定包目录。
 
 ### Web 工程
 
@@ -198,6 +199,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 [nixos-arch]: https://github.com/hakulab/nixos-config/blob/main/docs/reference/architecture.md
 [nixos-services]: https://github.com/hakulab/nixos-config/tree/main/modules/nixos
 [agents.nix]: https://github.com/hakulab/agents.nix
+[agent-company]: https://github.com/hakulab/agents.nix/blob/main/docs/agent-company.md
 [hakulab-plugins]: https://github.com/hakulab/plugins
 [devkit]: https://github.com/hakulab/devkit
 [flake-catalog]: https://github.com/hakulab/flake-catalog
