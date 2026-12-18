@@ -70,7 +70,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 
   - 提供版本锁定的 Nix devShell、类型化 Nushell 工具链、统一 pre-commit 门禁、可复用 OIDC 发布工作流与锁定包目录。
 
-### 全栈与边缘 Web
+### Web 工程
 
 - **[HAKULA†CHANNEL]**：基于自研静态与边缘技术栈构建的个人站。
 
