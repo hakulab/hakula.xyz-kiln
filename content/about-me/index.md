@@ -15,12 +15,12 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 ## :briefcase: 工作经历
 
-| 公司 / 部门                       | 岗位             | Base |              时间 |
-| :-------------------------------- | :--------------- | :--- | ----------------: |
-| [佳期投资] / Tech                 | Core Engineer    | 上海 |    2024-05 ~ 至今 |
-| 腾讯 / IEG / 天美 T1 / [元梦之星] | 后台开发         | 上海 | 2023-07 ~ 2024-05 |
-| 腾讯 / IEG / 天美 T1 / [刺客信条] | 后台开发         | 上海 | 2021-07 ~ 2023-07 |
-| 字节跳动 / 飞书 / RTC             | 后台开发（实习） | 上海 | 2021-03 ~ 2021-06 |
+| 公司 / 部门                       | 岗位               | 方向                                           | Base |              时间 |
+| :-------------------------------- | :----------------- | :--------------------------------------------- | :--- | ----------------: |
+| [佳期投资] / Tech                 | Core Engineer      | 量化数据基建、全栈平台、AI 工程提效            | 上海 |    2024-05 ~ 至今 |
+| 腾讯 / IEG / 天美 T1 / [元梦之星] | 游戏服务端开发     | Java 后端、压测                                | 上海 | 2023-07 ~ 2024-05 |
+| 腾讯 / IEG / 天美 T1 / [刺客信条] | C++ 游戏服务端开发 | C++ 业务、Go 基础设施与监控、Python 自动化测试 | 上海 | 2021-07 ~ 2023-07 |
+| 字节跳动 / 飞书 / RTC             | 后台开发（实习）   | Vue 3 / TypeScript 全栈                        | 上海 | 2021-03 ~ 2021-06 |
 
 [佳期投资]: https://www.jqinvestments.com
 [元梦之星]: https://ymzx.qq.com
@@ -35,73 +35,58 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 [拔尖计划]: https://cs.fudan.edu.cn/15/97/c24752a267671/page.htm
 
-## :star2: 历史成绩
+## :star2: 荣誉与成绩
 
-| 竞赛 / 测试 | 名次 / 成绩           |    时间 |
-| :---------- | :-------------------- | ------: |
-| CET-6       | 678 = 249 + 243 + 186 | 2019-06 |
-| #34 CPhO    | 上海赛区 省一 #16     | 2017-09 |
+| 荣誉 / 测试                          | 说明                                                          |    时间 |
+| :----------------------------------- | :------------------------------------------------------------ | ------: |
+| 腾讯天美工作室群 2022 年度最佳新锐奖 | 部门内仅 2 人                                                 |    2022 |
+| CET-6                                | 678 / 710（裸考一次），听力满分 249 + 阅读 243 + 写作翻译 186 | 2019-06 |
+| #34 CPhO                             | 上海赛区 省一，并列 #15，当年省队名额 12 人                   | 2017-09 |
+
+## :rocket: 开源项目
+
+活跃项目维护在 [Hakula Lab]，归档项目存放于 [Hakula Attic]。
+
+### AI Agent 工程
+
+- **[oxide-code]**：极简内核、一切皆插件的 Rust Coding Agent Harness。
+
+  - 核心工具、上下文压缩、安全护栏与记忆系统均作为独立插件运行，通过语言无关的 [进程外 JSON-RPC 2.0 边界][oxide-protocol] 与内核解耦，各层均可替换。
+  - 将 `CLAUDE.md`、Rules、Skills、Hooks、Subagents 与 Agent Teams 等常见概念统一投影到 [六个正交原语][oxide-principles]：Context Unit、Tool、Lifecycle Hook、Execution Profile、Session / Agent Lifecycle 与 Plugin Protocol。
+  - [约 14 MiB 原生二进制][oxide-performance]，10 ms 内启动，零遥测、只读 XDG 配置，原生保障 Prompt Cache 字节级稳定与无损 SQLite 会话树。
+
+### 声明式 Nix 与 DevOps
+
+- **[nixos-config]**：统一管理 NixOS 服务器、macOS / WSL 工作站与离线 Docker 开发容器的单 Flake 基础设施。
+
+  - 基于 [Colmena 与 disko 部署][nixos-arch]，内置 CI 与部署 derivation 一致性校验、Tailscale 远程构建节点与自建 OIDC 二进制缓存。
+  - 基于 `sops-nix` 管理加密密钥，自动校验密钥接收方且不向 Nix store 泄露明文。
+
+- **[agents.nix]**：面向多款 Coding Agent 的声明式 Home Manager 与 `nix-darwin` 模块。
+
+  - 在求值阶段完成权限策略校验，统一管理按能力路由的模型配置、Nushell Hook、运行时密钥路径与 [跨客户端技能分发][hakulab-plugins]。
+
+- **[devkit]** & **[flake-catalog]**：跨仓库工程治理与包供应链。
+
+  - 提供版本锁定的 Nix devShell、类型化 Nushell 工具链、统一 pre-commit 门禁、可复用 OIDC 发布工作流与锁定包目录。
+
+### 全栈与边缘 Web
+
+- **[HAKULA†CHANNEL]**：基于自研静态与边缘技术栈构建的个人站。
+
+  - **[kiln]**：Rust 静态站点生成器，支持事务式构建输出、嵌套 Markdown 指令、CSS / JS / HTML 压缩、WebP LQIP 图像管线与 WebSocket 热重载。
+  - **[IgnIt]**：基于 Tailwind CSS v4 的毛玻璃主题，提供语义化设计 Token、按需资源加载与中文排版优化。
+  - **[twikoo-api-worker]** & **[b2-worker]**：运行在 Cloudflare Workers 上的 D1 / R2 评论后端，以及 Backblaze B2 零出网流量代理。
 
 ## :hammer_and_wrench: 技术
 
 [![wakatime](https://wakatime.com/badge/user/f4a35a1f-0e29-4093-a647-e66aad164737.svg){height=20}](https://wakatime.com/@f4a35a1f-0e29-4093-a647-e66aad164737)
 
-<!-- Icons downloaded from https://github.com/devicons/devicon -->
-
-### 编程语言
-
-::: {.tech-icons}
-
-[![C++](assets/icons/cplusplus.svg){.tech-icon width=50 height=50}](https://www.cplusplus.com)
-[![Rust](assets/icons/rust.svg){.tech-icon .monochrome-icon width=50 height=50}](https://www.rust-lang.org)
-[![Python](assets/icons/python.svg){.tech-icon width=50 height=50}](https://www.python.org)
-[![TypeScript](assets/icons/typescript.svg){.tech-icon width=50 height=50}](https://www.typescriptlang.org)
-[![Go](assets/icons/go.svg){.tech-icon width=50 height=50}](https://golang.org)
-[![Nix](assets/icons/nixos.svg){.tech-icon width=50 height=50}](https://nixos.org)
-[![Bash](assets/icons/bash.svg){.tech-icon .monochrome-icon width=50 height=50}](https://www.gnu.org/software/bash/)
-
-:::
-
-### 技术栈
-
-::: {.tech-icons}
-
-[![Vue](assets/icons/vuejs.svg){.tech-icon width=50 height=50}](https://vuejs.org)
-[![Tailwind CSS](assets/icons/tailwindcss.svg){.tech-icon width=50 height=50}](https://tailwindcss.com)
-[![Node.js](assets/icons/nodejs.svg){.tech-icon width=50 height=50}](https://nodejs.org)
-[![MySQL](assets/icons/mysql.svg){.tech-icon width=50 height=50}](https://www.mysql.com)
-[![DuckDB](assets/icons/duckdb.svg){.tech-icon width=50 height=50}](https://duckdb.org)
-[![MongoDB](assets/icons/mongodb.svg){.tech-icon width=50 height=50}](https://www.mongodb.com)
-[![Redis](assets/icons/redis.svg){.tech-icon width=50 height=50}](https://redis.io)
-[![Elasticsearch](assets/icons/elasticsearch.svg){.tech-icon width=50 height=50}](https://www.elastic.co)
-[![CMake](assets/icons/cmake.svg){.tech-icon width=50 height=50}](https://cmake.org)
-[![Docker](assets/icons/docker.svg){.tech-icon width=50 height=50}](https://www.docker.com)
-[![Podman](assets/icons/podman.svg){.tech-icon width=50 height=50}](https://podman.io)
-[![Kubernetes](assets/icons/kubernetes.svg){.tech-icon width=50 height=50}](https://kubernetes.io)
-[![Nginx](assets/icons/nginx.svg){.tech-icon width=50 height=50}](https://nginx.org)
-[![Cloudflare](assets/icons/cloudflare.svg){.tech-icon width=50 height=50}](https://www.cloudflare.com)
-[![GitHub](assets/icons/github.svg){.tech-icon .monochrome-icon width=50 height=50}](https://github.com)
-[![GitLab](assets/icons/gitlab.svg){.tech-icon width=50 height=50}](https://gitlab.com)
-[![Prometheus](assets/icons/prometheus.svg){.tech-icon width=50 height=50}](https://prometheus.io)
-[![Grafana](assets/icons/grafana.svg){.tech-icon width=50 height=50}](https://grafana.com)
-
-:::
-
-### 开发环境
-
-::: {.tech-icons}
-
-[![Claude Code](assets/icons/claudecode.svg){.tech-icon width=50 height=50}](https://claude.com/product/claude-code)
-[![Codex](assets/icons/codex.svg){.tech-icon width=50 height=50}](https://openai.com/codex)
-[![Gemini](assets/icons/gemini.svg){.tech-icon width=50 height=50}](https://gemini.google.com)
-[![Zed](assets/icons/zed.svg){.tech-icon width=50 height=50}](https://zed.dev)
-[![Cursor](assets/icons/cursor.svg){.tech-icon width=50 height=50}](https://cursor.com)
-[![Nix / NixOS](assets/icons/nixos.svg){.tech-icon width=50 height=50}](https://nixos.org)
-[![macOS](assets/icons/apple.svg){.tech-icon .monochrome-icon width=50 height=50}](https://www.apple.com/macos)
-[![Zsh](assets/icons/zsh.svg){.tech-icon width=50 height=50}](https://zsh.sourceforge.io)
-[![Starship](assets/icons/starship.svg){.tech-icon width=50 height=50}](https://starship.rs)
-
-:::
+- **编程语言**：C++, Rust, Python, TypeScript, Nix, Nushell。
+- **AI 工程**：CLI-first Agent Harness、上下文与 Prompt Cache 工程、确定性权限边界、声明式多 Agent 工作流。
+- **数据与存储**：Apache Arrow, Parquet, DuckDB, PostgreSQL。
+- **基础设施与 DevOps**：Nix / NixOS, Kubernetes, Docker, Cloudflare Workers, Prometheus, Grafana。
+- **Web**：Vue, Tailwind CSS。
 
 ## :desktop_computer: 设备
 
@@ -201,3 +186,21 @@ url = "https://www.pixiv.net/artworks/64035231"
 ![表层 MBTI - INTJ](assets/mbti/intj.webp)
 
 ![荣格八维](assets/mbti/jungian-cognitive-functions.webp)
+
+[Hakula Lab]: https://github.com/hakulab
+[Hakula Attic]: https://github.com/hakulattic
+[oxide-code]: https://github.com/hakulab/oxide-code
+[oxide-protocol]: https://github.com/hakulab/oxide-code/blob/main/docs/reference/plugins/protocol.md
+[oxide-principles]: https://github.com/hakulab/oxide-code/blob/main/docs/architecture/principles.md
+[oxide-performance]: https://github.com/hakulab/oxide-code/blob/main/docs/reference/core/performance.md
+[nixos-config]: https://github.com/hakulab/nixos-config
+[nixos-arch]: https://github.com/hakulab/nixos-config/blob/main/docs/reference/architecture.md
+[agents.nix]: https://github.com/hakulab/agents.nix
+[hakulab-plugins]: https://github.com/hakulab/plugins
+[devkit]: https://github.com/hakulab/devkit
+[flake-catalog]: https://github.com/hakulab/flake-catalog
+[HAKULA†CHANNEL]: https://github.com/hakulab/hakula.xyz-kiln
+[kiln]: https://github.com/hakulab/kiln
+[IgnIt]: https://github.com/hakulab/IgnIt
+[twikoo-api-worker]: https://github.com/hakulab/twikoo-api-worker
+[b2-worker]: https://github.com/hakulab/b2-worker
