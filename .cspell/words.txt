@@ -153,6 +153,7 @@ O'Hallaron
 objdump
 overengineering
 Paindude
+Pandoc
 PAPERCUT
 Partitioner
 PCAT

@@ -75,7 +75,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 - **[HAKULA†CHANNEL]**：基于自研静态与边缘技术栈构建的个人站。
 
-  - **[kiln]**：Rust 静态站点生成器，支持事务式构建输出、嵌套 Markdown 指令、CSS / JS / HTML 压缩、WebP LQIP 图像管线与 WebSocket 热重载。
+  - **[kiln]**：面向中文技术写作的 Rust 静态站点生成器，支持 [Pandoc 属性与可嵌套、数据驱动的 `:::` 指令][kiln-syntax]、页面级 CSS / Tailwind 打包、内容哈希指纹与 WebP LQIP 占位图。
   - **[IgnIt]**：基于 Tailwind CSS v4 的毛玻璃主题，提供语义化设计 Token、按需资源加载与中文排版优化。
   - **[twikoo-api-worker]** & **[b2-worker]**：运行在 Cloudflare Workers 上的 D1 / R2 评论后端，以及 Backblaze B2 零出网流量代理。
 
@@ -205,6 +205,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 [flake-catalog]: https://github.com/hakulab/flake-catalog
 [HAKULA†CHANNEL]: https://github.com/hakulab/hakula.xyz-kiln
 [kiln]: https://github.com/hakulab/kiln
+[kiln-syntax]: https://github.com/hakulab/kiln/blob/main/docs/syntax.md
 [IgnIt]: https://github.com/hakulab/IgnIt
 [twikoo-api-worker]: https://github.com/hakulab/twikoo-api-worker
 [b2-worker]: https://github.com/hakulab/b2-worker
