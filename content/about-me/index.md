@@ -15,16 +15,20 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 ## :briefcase: 工作经历
 
-| 公司 / 部门                       | 岗位             | 方向                        |              时间 |
-| :-------------------------------- | :--------------- | :-------------------------- | ----------------: |
-| [佳期投资] / Tech                 | Core Engineer    | 数据基建、全栈开发、AI 提效 |    2024-05 ~ 至今 |
-| 腾讯 / IEG / 天美 T1 / [元梦之星] | 游戏服务端开发   | Java 后端                   | 2023-07 ~ 2024-05 |
-| 腾讯 / IEG / 天美 T1 / [刺客信条] | 游戏服务端开发   | C++ 后端、Go 可观测性       | 2021-07 ~ 2023-07 |
-| 字节跳动 / 飞书 / RTC             | 后台开发（实习） | Vue 3 / TypeScript 全栈开发 | 2021-03 ~ 2021-06 |
+::: {.nowrap-table}
+
+| 公司 / 部门                       | 岗位             | 方向                            |              时间 |
+| :-------------------------------- | :--------------- | :------------------------------ | ----------------: |
+| [佳期投资] / Tech                 | Core Engineer    | C++ 数据基建、全栈开发、AI 提效 |    2024-05 ~ 至今 |
+| 腾讯 / IEG / 天美 T1 / [元梦之星] | 游戏服务端开发   | Java 后端                       | 2023-07 ~ 2024-05 |
+| 腾讯 / IEG / 天美 T1 / [刺客信条] | 游戏服务端开发   | C++ 后端、Go 可观测性           | 2021-07 ~ 2023-07 |
+| 字节跳动 / 飞书 / RTC             | 后台开发（实习） | Vue 3 / TypeScript 全栈开发     | 2021-03 ~ 2021-06 |
 
 [佳期投资]: https://www.jqinvestments.com
 [元梦之星]: https://ymzx.qq.com
 [刺客信条]: https://www.assassinscreedjade.com
+
+:::
 
 ## :mortar_board: 教育经历
 
@@ -76,7 +80,11 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 ### 音游
 
-![不为所动，做更专业的自己](assets/you-need-more-practice.webp)
+<!-- markdownlint-disable MD045 -->
+
+![](assets/you-need-more-practice.webp)
+
+<!-- markdownlint-enable MD045 -->
 
 | 游戏名                 | ID                             | 段位 / 实力                                               |              时间 |
 | :--------------------- | :----------------------------- | :-------------------------------------------------------- | ----------------: |
@@ -156,3 +164,5 @@ url = "https://www.pixiv.net/artworks/64035231"
 ![表层 MBTI - INTJ](assets/mbti/intj.webp)
 
 ![荣格八维](assets/mbti/jungian-cognitive-functions.webp)
+
+更多解读见 [「我是谁？」——基于 Gemini 2.5 Pro，对自己做一次精神分析](/posts/essay/who-am-i/)。

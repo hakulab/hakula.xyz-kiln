@@ -1,0 +1,6 @@
+.nowrap-table {
+  th,
+  td {
+    @apply min-w-0 whitespace-nowrap;
+  }
+}
