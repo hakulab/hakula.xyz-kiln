@@ -80,11 +80,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 ### 音游
 
-<!-- markdownlint-disable MD045 -->
-
-![](assets/you-need-more-practice.webp)
-
-<!-- markdownlint-enable MD045 -->
+![不为所动，做更专业的自己](assets/you-need-more-practice.webp)
 
 | 游戏名                 | ID                             | 段位 / 实力                                               |              时间 |
 | :--------------------- | :----------------------------- | :-------------------------------------------------------- | ----------------: |
@@ -159,10 +155,9 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 ### 荣格八维
 
-> [荣格八维认知动力测试 - Totypes](https://totypes.com)
+> [荣格八维认知动力测试 - Totypes](https://totypes.com)\
+> [「我是谁？」——基于 Gemini 2.5 Pro，对自己做一次精神分析](/posts/essay/who-am-i/)
 
 ![表层 MBTI - INTJ](assets/mbti/intj.webp)
 
 ![荣格八维](assets/mbti/jungian-cognitive-functions.webp)
-
-更多解读见 [「我是谁？」——基于 Gemini 2.5 Pro，对自己做一次精神分析](/posts/essay/who-am-i/)。
