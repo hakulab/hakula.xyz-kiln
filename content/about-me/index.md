@@ -53,7 +53,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 
   - 面向快速演进的 AI 模型与工作流，摆脱单体 Harness 的历史包袱：核心工具、上下文压缩、安全护栏与记忆系统均运行在语言无关的 [进程外 JSON-RPC 2.0 边界][oxide-protocol] 之外，各层皆可随最佳实践独立替换。
   - 将 Claude Code、Codex、Cursor 等各类 Harness 中十余种碎片化概念（从 `AGENTS.md`、Skills、Workflows 到 Modes、Hooks、Subagents 与 Agent Teams）收束为 [六个正交原语][oxide-principles]。
-  - [约 14 MiB 原生二进制][oxide-performance]，10 ms 内启动，零遥测、只读 XDG 配置，原生保障 Prompt Cache 字节级稳定与无损 SQLite 会话树。
+  - [约 14 MiB 原生二进制][oxide-performance]，10 ms 内启动，零遥测、无后台守护进程，严格只读 XDG 配置原生适配 Nix / Home Manager，并支持无损 SQLite 会话树。
 
 ### 声明式 Nix 与 DevOps
 
