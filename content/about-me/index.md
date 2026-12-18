@@ -44,9 +44,9 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 ## :rocket: 开源项目 & 技术栈
 
-- **[GitHub Profile]**：精选开源项目、技术栈与近期动态概览。
-- **[Hakula Lab]**：持续维护的活跃开源项目（如 `oxide-code`、`nixos-config`、`agents.nix`、`kiln` 等）。
-- **[Hakula Attic]**：早期与归档项目。
+- **[GitHub Profile]**：概览
+- **[Hakula Lab]**：近期活跃项目
+- **[Hakula Attic]**：早期归档项目
 
 [GitHub Profile]: https://github.com/hakula139
 [Hakula Lab]: https://github.com/hakulab
