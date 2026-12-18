@@ -42,25 +42,15 @@ url = "https://www.pixiv.net/artworks/64035231"
 | CET-6    | 678（裸考）= 听力满分 249 + 阅读 243 + 写作翻译 186 | 2019-06 |
 | #34 CPhO | 上海赛区 省一 #15（省队 12 人）                     | 2017-09 |
 
-## :rocket: 开源项目
+## :rocket: 开源项目 & 技术栈
 
-- **[GitHub Profile]**：精选开源项目与近期动态概览。
+- **[GitHub Profile]**：精选开源项目、技术栈与近期动态概览。
 - **[Hakula Lab]**：持续维护的活跃开源项目（如 `oxide-code`、`nixos-config`、`agents.nix`、`kiln` 等）。
 - **[Hakula Attic]**：早期与归档项目。
 
 [GitHub Profile]: https://github.com/hakula139
 [Hakula Lab]: https://github.com/hakulab
 [Hakula Attic]: https://github.com/hakulattic
-
-## :hammer_and_wrench: 技术
-
-[![wakatime](https://wakatime.com/badge/user/f4a35a1f-0e29-4093-a647-e66aad164737.svg){height=20}](https://wakatime.com/@f4a35a1f-0e29-4093-a647-e66aad164737)
-
-- **编程语言**：C++, Python, TypeScript, Rust, Nix, Nushell
-- **AI 工程**：CLI-first Harness 工程、多 Agent 编排、记忆系统、Agent 评测
-- **数据与存储**：Apache Arrow, Parquet, DuckDB, PostgreSQL
-- **基础设施与 DevOps**：Docker, Kubernetes, GitOps, Prometheus, Grafana, Nix / NixOS, Cloudflare Workers
-- **Web**：Vue, Tailwind CSS
 
 ## :desktop_computer: 设备
 
