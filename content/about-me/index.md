@@ -52,7 +52,7 @@ url = "https://www.pixiv.net/artworks/64035231"
 - **[oxide-code]**：极简内核、一切皆插件的 Rust Coding Agent Harness。
 
   - 面向快速演进的 AI 模型与工作流，摆脱单体 Harness 的历史包袱：核心工具、上下文压缩、安全护栏与记忆系统均运行在语言无关的 [进程外 JSON-RPC 2.0 边界][oxide-protocol] 之外，各层皆可随最佳实践独立替换。
-  - 将 `AGENTS.md`、Skills、Slash Commands、Modes、Hooks、Subagents、Agent Teams 与会话分支等常见概念统一投影到 [六个正交原语][oxide-principles]：Context Unit、Tool、Lifecycle Hook、Execution Profile、Session / Agent Lifecycle 与 Plugin Protocol。
+  - 将 `AGENTS.md`、Skills、Slash Commands、Modes、Hooks、Subagents、Agent Teams 与会话分支等碎片化概念统一投影到 [六个正交原语][oxide-principles]：Context Unit、Tool、Lifecycle Hook、Execution Profile、Session / Agent Lifecycle 与 Plugin Protocol。
   - [约 14 MiB 原生二进制][oxide-performance]，10 ms 内启动，零遥测、只读 XDG 配置，原生保障 Prompt Cache 字节级稳定与无损 SQLite 会话树。
 
 ### 声明式 Nix 与 DevOps
