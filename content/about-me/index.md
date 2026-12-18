@@ -190,9 +190,9 @@ url = "https://www.pixiv.net/artworks/64035231"
 [Hakula Lab]: https://github.com/hakulab
 [Hakula Attic]: https://github.com/hakulattic
 [oxide-code]: https://github.com/hakulab/oxide-code
-[oxide-protocol]: https://github.com/hakulab/oxide-code/blob/main/docs/reference/plugins/protocol.md
-[oxide-principles]: https://github.com/hakulab/oxide-code/blob/main/docs/architecture/principles.md
-[oxide-performance]: https://github.com/hakulab/oxide-code/blob/main/docs/reference/core/performance.md
+[oxide-protocol]: https://ox.hakula.xyz/reference/plugins/protocol/
+[oxide-principles]: https://ox.hakula.xyz/architecture/principles/
+[oxide-performance]: https://ox.hakula.xyz/reference/core/performance/
 [nixos-config]: https://github.com/hakulab/nixos-config
 [nixos-arch]: https://github.com/hakulab/nixos-config/blob/main/docs/reference/architecture.md
 [agents.nix]: https://github.com/hakulab/agents.nix
