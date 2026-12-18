@@ -33,7 +33,6 @@ CloudCone
 Cloudreve
 codinfox
 Colman
-Colmena
 convolutional
 cookiejar
 cppreference
@@ -153,7 +152,6 @@ O'Hallaron
 objdump
 overengineering
 Paindude
-Pandoc
 PAPERCUT
 Partitioner
 PCAT

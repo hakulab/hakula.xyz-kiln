@@ -44,39 +44,13 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 ## :rocket: 开源项目
 
-活跃项目维护在 [Hakula Lab]，归档项目存放于 [Hakula Attic]。
+- **[GitHub Profile]**：精选开源项目与近期动态概览。
+- **[Hakula Lab]**：持续维护的活跃开源项目（如 `oxide-code`、`nixos-config`、`agents.nix`、`kiln` 等）。
+- **[Hakula Attic]**：早期与归档项目。
 
-### AI Agent 工程
-
-- **[oxide-code]**：极简内核、一切皆插件的 Rust Coding Agent Harness。
-
-  - 面对快速演进的模型与工作流，避免单体 Harness 带来的演进包袱：核心工具、上下文压缩、安全护栏与记忆系统均作为独立进程插件，通过语言无关的 [JSON-RPC 2.0 协议][oxide-protocol] 与内核通信，随时可按需替换。
-  - 将 Claude Code、Codex 等各类 Harness 中十余种碎片化概念（从 `AGENTS.md`、Skills、Workflows 到 Modes、Hooks、Subagents 与 Agent Teams）收束为 [6 个正交原语][oxide-principles]。
-  - [约 14 MiB 原生二进制][oxide-performance]，启动耗时 < 10 ms，零遥测、无常驻进程；内置无损 SQLite 会话树，原生支持 [ACP][oxide-acp] 与 Nix Flake（只读 XDG 配置）。
-
-### 声明式 Nix 与 DevOps
-
-- **[nixos-config]**：用单个 Nix Flake 统一管理 NixOS 服务器、macOS / WSL 工作站与离线 Docker 开发容器。
-
-  - 基于 [Colmena 与 disko 部署][nixos-arch]，校验 CI 与实际部署的 derivation 一致性，并配套 Tailscale 远程构建与自建 OIDC 二进制缓存。
-  - 运行 [10 余项加固自托管服务][nixos-services]，通过 `sops-nix` 管理加密密钥并自动审计接收方。
-
-- **[agents.nix]**：基于 Home Manager 与 `nix-darwin` 的多 Harness 声明式配置与编排层。
-
-  - 在 Claude Code、Codex、Antigravity、OMP 与 Oxide Code 之间复用同一份声明式配置，统一管理 Profile / 渠道切换、按能力路由模型与 [分角色多 Agent 编排][agent-company]。
-  - 在 Nix 求值期校验权限策略，并统一配置 Nushell Hook、运行时密钥路径与 [跨客户端技能分发][hakulab-plugins]。
-
-- **[devkit]** & **[flake-catalog]**：面向 20+ 仓库的统一工程预设与锁定包目录。
-
-  - 复用 GitHub Actions 工作流（CI、OIDC 二进制缓存、发版与 Renovate），并共享 Nix devShell、类型化 Nushell 工具链与 pre-commit / linter 规范。
-
-### 全栈与 Web 工程
-
-- **[HAKULA†CHANNEL]**：基于自研静态与边缘技术栈搭建的个人站。
-
-  - **[kiln]**：面向中文技术写作的 Rust 静态站点生成器，支持 [Pandoc 属性与可嵌套、数据驱动的 `:::` 指令][kiln-syntax]、页面级 CSS / Tailwind 打包、内容哈希指纹与 WebP LQIP 占位图。
-  - **[IgnIt]**：基于 Tailwind CSS v4 的毛玻璃主题，提供语义化设计 Token、按需资源加载与中文排版优化。
-  - **[twikoo-api-worker]** & **[b2-worker]**：运行在 Cloudflare Workers 上的 D1 / R2 评论后端，以及 Backblaze B2 零出网流量代理。
+[GitHub Profile]: https://github.com/hakula139
+[Hakula Lab]: https://github.com/hakulab
+[Hakula Attic]: https://github.com/hakulattic
 
 ## :hammer_and_wrench: 技术
 
@@ -186,25 +160,3 @@ url = "https://www.pixiv.net/artworks/64035231"
 ![表层 MBTI - INTJ](assets/mbti/intj.webp)
 
 ![荣格八维](assets/mbti/jungian-cognitive-functions.webp)
-
-[Hakula Lab]: https://github.com/hakulab
-[Hakula Attic]: https://github.com/hakulattic
-[oxide-code]: https://github.com/hakulab/oxide-code
-[oxide-protocol]: https://ox.hakula.xyz/reference/plugins/protocol/
-[oxide-principles]: https://ox.hakula.xyz/architecture/principles/
-[oxide-performance]: https://ox.hakula.xyz/reference/core/performance/
-[oxide-acp]: https://ox.hakula.xyz/reference/extensions/acp/
-[nixos-config]: https://github.com/hakulab/nixos-config
-[nixos-arch]: https://github.com/hakulab/nixos-config/blob/main/docs/reference/architecture.md
-[nixos-services]: https://github.com/hakulab/nixos-config/tree/main/modules/nixos
-[agents.nix]: https://github.com/hakulab/agents.nix
-[agent-company]: https://github.com/hakulab/agents.nix/blob/main/docs/agent-company.md
-[hakulab-plugins]: https://github.com/hakulab/plugins
-[devkit]: https://github.com/hakulab/devkit
-[flake-catalog]: https://github.com/hakulab/flake-catalog
-[HAKULA†CHANNEL]: https://github.com/hakulab/hakula.xyz-kiln
-[kiln]: https://github.com/hakulab/kiln
-[kiln-syntax]: https://github.com/hakulab/kiln/blob/main/docs/syntax.md
-[IgnIt]: https://github.com/hakulab/IgnIt
-[twikoo-api-worker]: https://github.com/hakulab/twikoo-api-worker
-[b2-worker]: https://github.com/hakulab/b2-worker
