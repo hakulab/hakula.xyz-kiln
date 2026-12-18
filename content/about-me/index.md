@@ -155,9 +155,10 @@ url = "https://www.pixiv.net/artworks/64035231"
 
 ### 荣格八维
 
-> [荣格八维认知动力测试 - Totypes](https://totypes.com)\
-> [「我是谁？」——基于 Gemini 2.5 Pro，对自己做一次精神分析](/posts/essay/who-am-i/)
+> [荣格八维认知动力测试 - Totypes](https://totypes.com)
 
 ![表层 MBTI - INTJ](assets/mbti/intj.webp)
 
 ![荣格八维](assets/mbti/jungian-cognitive-functions.webp)
+
+- [「我是谁？」——基于 Gemini 2.5 Pro，对自己做一次精神分析](/posts/essay/who-am-i/)
