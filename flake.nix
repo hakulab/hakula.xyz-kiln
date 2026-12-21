@@ -15,7 +15,7 @@
     kiln.url = "github:hakulab/kiln/v1.1.0";
 
     devkit = {
-      url = "github:hakulab/devkit/v9";
+      url = "github:hakulab/devkit/v11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
@@ -44,7 +44,6 @@
           hooks = {
             cspell.package = dk.nodeTool "cspell";
             eslint.enable = true;
-            markdownlint-cli2.settings.configPath = ".markdownlint-cli2.jsonc";
             nu-check.enable = true;
             prettier = {
               enable = true;
