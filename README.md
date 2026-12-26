@@ -3,7 +3,7 @@
 [![CI](https://github.com/hakulab/hakula.xyz-kiln/actions/workflows/ci.yml/badge.svg)](https://github.com/hakulab/hakula.xyz-kiln/actions/workflows/ci.yml)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-orange.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0)
-![WakaTime coding time for hakula.xyz-kiln](https://wakatime.com/badge/user/f4a35a1f-0e29-4093-a647-e66aad164737/project/ab6e0cef-1d0d-4592-97cf-4948b9e1472c.svg)
+![WakaTime coding time for hakula.xyz-kiln](https://wakapi.hakula.xyz/api/badge/Hakula/interval:any/project:hakula.xyz-kiln?label=wakatime)
 
 My personal website, built with [kiln](https://github.com/hakulab/kiln) and the [IgnIt](https://github.com/hakulab/IgnIt) theme.
 
